@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Portfolio of Harsh Pawar — full-stack developer building resilient, thoughtful software." />
+    <meta name="theme-color" content="#321e48" />
+    <title>Harsh Pawar — Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-noise" aria-hidden="true"></div>
+    <canvas class="network-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <div class="site-frame">
+      <header class="site-header" id="top">
+        <a class="brand" href="#home" aria-label="Harsh Pawar home">
+          <span class="brand-mark">HP</span>
+          <span class="brand-name">HARSH<br />PAWAR</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <a class="nav-link is-active" href="#home">Home</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#work">Work</a>
+          <a class="nav-link" href="#signals">Signals</a>
+        </nav>
+
+        <a class="availability" href="#contact">
+          <span class="availability-dot"></span>
+          Available for opportunities
+        </a>
+      </header>
+
+      <main>
+        <section class="hero section" id="home">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span> FULL-STACK DEVELOPER / INDIA</p>
+            <h1>Building <span class="outline-text">useful</span><br />software that<br /><em>keeps moving.</em></h1>
+            <p class="hero-intro">I’m Harsh Pawar, a MERN-focused full-stack developer who turns complicated product ideas into dependable web, desktop, and mobile experiences.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#work">Explore selected work <span>↘</span></a>
+              <a class="text-link" href="assets/Harsh_Pawar_Resume.docx" download>Download résumé <span>↓</span></a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" aria-label="Animated developer system visualization">
+            <div class="visual-grain"></div>
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+            <div class="core-shell">
+              <div class="core-ring core-ring-one"></div>
+              <div class="core-ring core-ring-two"></div>
+              <div class="core-ring core-ring-three">
+                <img class="portrait-image" src="assets/harsh-pawar-portrait.png" alt="Portrait of Harsh Pawar" />
+              </div>
+            </div>
+            <div class="node node-one"><span></span>REACT</div>
+            <div class="node node-two"><span></span>NODE</div>
+            <div class="node node-three"><span></span>AI / ML</div>
+            <div class="node node-four"><span></span>SHIP</div>
+            <div class="visual-label visual-label-top">SYSTEMS<br />THINKING</div>
+            <div class="visual-label visual-label-bottom">DESIGN + ENGINEERING</div>
+            <div class="scanline"></div>
+          </div>
+
+          <div class="hero-footer reveal">
+            <a class="scroll-note" href="#about"><span class="scroll-dot"></span> SCROLL TO INITIALIZE</a>
+            <div class="hero-metrics" aria-label="Career highlights">
+              <div><strong>₹50K+</strong><span>Commercial<br />revenue</span></div>
+              <div><strong>03+</strong><span>Production-grade<br />products</span></div>
+              <div><strong>130+</strong><span>DSA problems<br />solved</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="about section" id="about">
+          <div class="section-index reveal"><span>01</span><i></i><span>PROFILE</span></div>
+          <div class="about-grid">
+            <div class="about-copy reveal">
+              <p class="eyebrow"><span class="eyebrow-line"></span> ABOUT THE BUILDER</p>
+              <h2>Clarity in the interface.<br /><em>Rigor</em> underneath it.</h2>
+            </div>
+            <div class="about-text reveal">
+              <p>I am a B.Tech Computer Science & Engineering student at Lovely Professional University with a practical bias for ownership. From offline-first POS software to assistive AI navigation, I enjoy work where a thoughtful system can make a real difference.</p>
+              <p>My approach connects product experience, resilient architecture, and the small implementation details that make software feel effortless.</p>
+              <div class="about-tags"><span>React ecosystem</span><span>Backend systems</span><span>Product thinking</span></div>
+            </div>
+          </div>
+
+          <div class="capability-grid">
+            <article class="capability-card reveal">
+              <span class="card-number">01 /</span>
+              <div class="capability-icon">&lt;/&gt;</div>
+              <h3>Interface systems</h3>
+              <p>Responsive, accessible product experiences built with React, TypeScript, Next.js, Tailwind, and React Native.</p>
+              <div class="tool-row"><span>REACT</span><span>TYPESCRIPT</span><span>NEXT.JS</span></div>
+            </article>
+            <article class="capability-card reveal">
+              <span class="card-number">02 /</span>
+              <div class="capability-icon">{ }</div>
+              <h3>Application logic</h3>
+              <p>Secure APIs, authentication flows, real-time features, and cloud-ready services with reliable data foundations.</p>
+              <div class="tool-row"><span>NODE.JS</span><span>EXPRESS</span><span>JWT</span></div>
+            </article>
+            <article class="capability-card reveal">
+              <span class="card-number">03 /</span>
+              <div class="capability-icon">◌</div>
+              <h3>Delivery &amp; scale</h3>
+              <p>Offline-first workflows, CI/CD, Docker, Electron packaging, and architecture designed around real-world constraints.</p>
+              <div class="tool-row"><span>DOCKER</span><span>CI/CD</span><span>ELECTRON</span></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="work section" id="work">
+          <div class="section-index reveal"><span>02</span><i></i><span>SELECTED WORK</span></div>
+          <div class="work-heading reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span> PRODUCT ENGINEERING</p>
+            <h2>Selected systems,<br />built <em>to be used.</em></h2>
+            <p>Three projects that demonstrate how I work across product surfaces, technical constraints, and delivery.</p>
+          </div>
+
+          <div class="project-stack">
+            <article class="project-card project-card-pos reveal">
+              <div class="project-meta"><span>01 / 03</span><span>JAN 2025 — PRESENT</span></div>
+              <div class="project-art pos-art" aria-hidden="true">
+                <div class="pos-window"><div class="window-top"><i></i><i></i><i></i><span>JATTKART / POS</span></div><div class="pos-body"><div class="pos-side"></div><div class="pos-lines"><b></b><b></b><b></b><b></b></div><div class="pos-total">₹ 48,650</div></div></div>
+                <div class="art-chip chip-sync">● SYNCED</div>
+                <div class="art-chip chip-offline">OFFLINE-FIRST</div>
+              </div>
+              <div class="project-main">
+                <p class="project-kicker">DESKTOP COMMERCE / CLIENT DELIVERY</p>
+                <h3>Jattkart <span>POS</span></h3>
+                <p class="project-summary">A zero-install, offline-first retail and warehouse POS platform designed for continuity when the internet is not.</p>
+                <ul class="feature-list"><li>Electron desktop shell with React and Express</li><li>Background worker for offline-to-cloud MongoDB sync</li><li>Role-based operations, inventory, racks, and orders</li></ul>
+              </div>
+              <div class="project-aside"><span class="project-result">₹50K+</span><p>Revenue generated across Billing, Inventory &amp; Warehouse deployments.</p><button class="project-open" type="button" data-project="jattkart">Project briefing <span>↗</span></button></div>
+            </article>
+
+            <article class="project-card project-card-learn reveal">
+              <div class="project-meta"><span>02 / 03</span><span>OCT 2024 — DEC 2024</span></div>
+              <div class="project-art learn-art" aria-hidden="true">
+                <div class="learn-grid"><span>ALGO</span><span>UI/UX</span><span>JS</span><span>DBMS</span><span>∞</span><span>API</span><span>ML</span><span>CSS</span><span>+12</span></div>
+                <div class="learn-score"><small>YOUR IMPACT</small><strong>08,460</strong><span>XP earned</span></div>
+              </div>
+              <div class="project-main">
+                <p class="project-kicker">COLLABORATIVE EDUCATION PLATFORM</p>
+                <h3>Learn<span>Hub</span></h3>
+                <p class="project-summary">A peer-to-peer learning space that makes discovering, sharing, and recognizing useful study resources feel rewarding.</p>
+                <ul class="feature-list"><li>Uploads, ratings, bookmarks, comments, and live notifications</li><li>Gamification with badges, points, and leaderboard</li><li>CI/CD testing pipeline and secure Supabase policies</li></ul>
+              </div>
+              <div class="project-aside"><span class="project-result">REALTIME</span><p>Collaborative feedback loops backed by Supabase and a moderated admin portal.</p><button class="project-open" type="button" data-project="learnhub">Project briefing <span>↗</span></button></div>
+            </article>
+
+            <article class="project-card project-card-sixth reveal">
+              <div class="project-meta"><span>03 / 03</span><span>SEP 2024 — PRESENT</span></div>
+              <div class="project-art sixth-art" aria-hidden="true">
+                <div class="map-ring"><div class="map-route"></div><div class="map-pin pin-a"></div><div class="map-pin pin-b"></div><div class="pulse-dot"></div></div>
+                <div class="voice-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="art-chip chip-ai">AI VISION ACTIVE</div>
+              </div>
+              <div class="project-main">
+                <p class="project-kicker">ASSISTIVE MOBILE TECHNOLOGY</p>
+                <h3>Sixth<span>Sense</span></h3>
+                <p class="project-summary">An AI navigation app that supports visually impaired users with context-aware guidance, safer movement, and a fast emergency path.</p>
+                <ul class="feature-list"><li>Image recognition, GPS navigation, and voice guidance</li><li>One-touch SOS with automatic location sharing</li><li>Firebase backend and patent disclosure for the architecture</li></ul>
+              </div>
+              <div class="project-aside"><span class="project-result">AI + CARE</span><p>Technology designed around everyday independence and a more confident journey.</p><button class="project-open" type="button" data-project="sixthsense">Project briefing <span>↗</span></button></div>
+            </article>
+          </div>
+
+          <a class="github-strip reveal" href="https://github.com/Harsh-11-04" target="_blank" rel="noreferrer"><span>MORE BUILDS, EXPERIMENTS &amp; OPEN SOURCE</span><strong>VIEW GITHUB <b>↗</b></strong></a>
+        </section>
+
+        <section class="signals section" id="signals">
+          <div class="section-index reveal"><span>03</span><i></i><span>SIGNALS</span></div>
+          <div class="signals-grid">
+            <div class="signal-intro reveal">
+              <p class="eyebrow"><span class="eyebrow-line"></span> TRAJECTORY</p>
+              <h2>Learning in<br /><em>public.</em></h2>
+              <p>The way I keep my systems sharp: compete, build, document, improve.</p>
+            </div>
+            <div class="signal-list">
+              <article class="signal-item reveal"><span class="signal-mark">01</span><div><h3>1st place, Apna College Buildathon</h3><p>Led end-to-end AI product development under a time-constrained build cycle at LPU.</p></div><span class="signal-type">BUILD</span></article>
+              <article class="signal-item reveal"><span class="signal-mark">02</span><div><h3>Runner-up, H28 Hackathon</h3><p>Delivered a functional ML prototype that placed second among the competing teams.</p></div><span class="signal-type">SHIP</span></article>
+              <article class="signal-item reveal"><span class="signal-mark">03</span><div><h3>Oracle &amp; cloud foundations</h3><p>Oracle Data Platform, OCI AI Foundations, and Generative AI Foundations certified in 2025.</p></div><span class="signal-type">LEARN</span></article>
+              <article class="signal-item reveal"><span class="signal-mark">04</span><div><h3>Computer Science, LPU</h3><p>B.Tech CSE · Aug 2023 — Present · Building a durable foundation in systems and software engineering.</p></div><span class="signal-type">GROW</span></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="contact section" id="contact">
+          <div class="contact-panel reveal">
+            <div class="contact-copy">
+              <p class="eyebrow"><span class="eyebrow-line"></span> OPEN CHANNEL</p>
+              <h2>Have a meaningful<br />problem to <em>solve?</em></h2>
+              <p>I’m open to roles, product collaborations, and conversations around technology that does real work.</p>
+              <div class="contact-links">
+                <a href="mailto:harshpawar458@gmail.com">harshpawar458@gmail.com <span>↗</span></a>
+                <a href="tel:+918923596154">+91 89235 96154 <span>↗</span></a>
+              </div>
+            </div>
+            <form class="contact-form" id="contact-form">
+              <label><span>Your name</span><input id="name" name="name" autocomplete="name" required placeholder="Jane Doe" /></label>
+              <label><span>Your email</span><input id="email" name="email" type="email" autocomplete="email" required placeholder="jane@company.com" /></label>
+              <label><span>A short note</span><textarea id="message" name="message" rows="4" required placeholder="Tell me about the opportunity..."></textarea></label>
+              <button class="button button-primary" type="submit">Send message <span>↗</span></button>
+              <p class="form-note" id="form-note" aria-live="polite">This opens your email client — no form data is stored here.</p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <a class="brand" href="#top" aria-label="Back to top"><span class="brand-mark">HP</span><span class="brand-name">HARSH<br />PAWAR</span></a>
+        <p>Designed &amp; engineered by Harsh Pawar<br /><span>© <span id="year"></span> / ALL SYSTEMS NOMINAL</span></p>
+        <div><a href="https://linkedin.com/in/harshpawar" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/Harsh-11-04" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+      </footer>
+    </div>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close project briefing">×</button>
+      <p class="dialog-label">PROJECT BRIEFING / <span id="dialog-index">01</span></p>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-description"></p>
+      <div class="dialog-grid"><div><span>STACK</span><p id="dialog-stack"></p></div><div><span>FOCUS</span><p id="dialog-focus"></p></div></div>
+      <a href="https://github.com/Harsh-11-04" target="_blank" rel="noreferrer" class="button button-primary">Explore GitHub <span>↗</span></a>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

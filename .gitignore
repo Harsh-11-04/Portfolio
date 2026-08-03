@@ -1,0 +1,8 @@
+# Local preview artifacts
+server.out
+server.err
+preview-*.png
+
+# Operating-system files
+.DS_Store
+Thumbs.db
